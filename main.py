@@ -13,6 +13,8 @@ ENTRY_HEAD = "The typo was in the docs, the docs linked to a forum, the forum li
 ENTRY_TAIL = "2014 answer, and now I'm emotionally invested in a stranger's decade-old argument."
 ENTRY_LINE = ENTRY_HEAD + ENTRY_TAIL
 
+# Verified by running this script: entry.txt holds exactly 158 bytes, no newline.
+
 
 def main():
     out_dir = Path(os.environ.get("MAKEFUN_OUTPUT_DIR", "/output"))
